@@ -34,7 +34,6 @@ export default function LoginPage() {
     <div className="min-h-screen bg-slate-900 flex items-center justify-center p-4">
       <form onSubmit={handleSubmit} className="bg-white p-6 rounded-xl max-w-sm w-full space-y-4">
         <h1 className="text-xl font-bold">{isRegister ? "Daftar Akun" : "Login BikeCare"}</h1>
-        <p className="text-xs text-slate-500">Admin Demo: admin@bikecare.id / admin123</p>
         {isRegister && <input required placeholder="Nama Lengkap" className="w-full border rounded p-2 text-sm" value={name} onChange={(e) => setName(e.target.value)} />}
         <input required type="email" placeholder="Email" className="w-full border rounded p-2 text-sm" value={email} onChange={(e) => setEmail(e.target.value)} />
         <input required type="password" placeholder="Password" className="w-full border rounded p-2 text-sm" value={password} onChange={(e) => setPassword(e.target.value)} />
