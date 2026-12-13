@@ -1,0 +1,7 @@
+/bikecare-backend/vendor/
+/bikecare-backend/node_modules/
+/bikecare-backend/.env
+/bikecare-frontend/node_modules/
+/bikecare-frontend/dist/
+/bikecare-frontend/.env
+.DS_Store
